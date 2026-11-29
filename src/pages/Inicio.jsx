@@ -1,16 +1,13 @@
-import { Container, Typography, Button } from '@mui/material'
+import Hero from '../components/Hero';
+import FranjaEtiquetas from '../components/FranjaEtiquetas';
+import SeccionPresentacion from '../components/SeccionPresentacion';
 
-function Inicio() {
+export default function Inicio() {
   return (
-    <Container>
-      <Typography variant="h3" component="h1">
-        Inicio
-      </Typography>
-      <Button variant="contained">
-        Botón de Material UI
-      </Button>
-    </Container>
-  )
+    <>
+      <Hero />
+      <FranjaEtiquetas />
+      <SeccionPresentacion />
+    </>
+  );
 }
-
-export default Inicio
