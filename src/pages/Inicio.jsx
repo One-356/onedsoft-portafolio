@@ -1,6 +1,7 @@
 import Hero from '../components/Hero';
 import FranjaEtiquetas from '../components/FranjaEtiquetas';
 import SeccionPresentacion from '../components/SeccionPresentacion';
+import TarjetasServicio from '../components/TarjetasServicio'
 
 export default function Inicio() {
   return (
@@ -8,6 +9,7 @@ export default function Inicio() {
       <Hero />
       <FranjaEtiquetas />
       <SeccionPresentacion />
+      <TarjetasServicio />
     </>
   );
 }
