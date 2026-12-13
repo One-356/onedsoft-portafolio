@@ -5,7 +5,7 @@ export default function TarjetaTecnologia({ icono, nombre, nivel, aprendiendo = 
     <Box
       sx={{
         border: '3px',
-        borderStyle: aprendiendo ? 'dashed' : 'solid',
+        borderStyle: 'solid',
         borderColor: 'text.primary',
         bgcolor: 'background.paper',
       }}

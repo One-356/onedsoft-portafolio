@@ -46,14 +46,8 @@ function Navbar() {
       <Typography component={NavLink} to="/proyectos" sx={{ px: 2, py: 1, color: 'inherit', textDecoration: 'none', '&.active': { bgcolor: 'primary.main', color: '#FFFFFF', clipPath: 'polygon(8% 0, 100% 0, 92% 100%, 0 100%)' } }}>
         Proyectos
       </Typography>
-      <Typography component={NavLink} to="/habilidades-tecnologias" sx={{ px: 2, py: 1, color: 'inherit', textDecoration: 'none', '&.active': { bgcolor: 'primary.main', color: '#FFFFFF', clipPath: 'polygon(8% 0, 100% 0, 92% 100%, 0 100%)' } }}>
-        Habilidades y tecnologías
-      </Typography>
       <Typography component={NavLink} to="/servicios" sx={{ px: 2, py: 1, color: 'inherit', textDecoration: 'none', '&.active': { bgcolor: 'primary.main', color: '#FFFFFF', clipPath: 'polygon(8% 0, 100% 0, 92% 100%, 0 100%)' } }}>
         Servicios
-      </Typography>
-      <Typography component={NavLink} to="/contacto" sx={{ px: 2, py: 1, color: 'inherit', textDecoration: 'none', '&.active': { bgcolor: 'primary.main', color: '#FFFFFF', clipPath: 'polygon(8% 0, 100% 0, 92% 100%, 0 100%)' } }}>
-        Contacto
       </Typography>
     </Box>
   )

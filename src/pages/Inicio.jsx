@@ -1,8 +1,11 @@
 import Hero from '../components/Hero';
 import FranjaEtiquetas from '../components/FranjaEtiquetas';
 import SeccionPresentacion from '../components/SeccionPresentacion';
-import TarjetasServicio from '../components/TarjetasServicio'
 import SeccionTecnologias from '../components/SeccionTecnologias';
+import SeccionContacto from '../components/SeccionContacto';
+import SeccionServicios from '../components/SeccionServicios';
+import SeccionProyectos from '../components/SeccionProyectos';
+
 
 export default function Inicio() {
   return (
@@ -10,8 +13,10 @@ export default function Inicio() {
       <Hero />
       <FranjaEtiquetas />
       <SeccionPresentacion />
-      <TarjetasServicio />
+      <SeccionServicios />
+      <SeccionProyectos />
       <SeccionTecnologias />
+      <SeccionContacto />
     </>
   );
 }

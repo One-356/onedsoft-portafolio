@@ -36,7 +36,7 @@ function Tarjeta({ icono, titulo, descripcion }) {
   );
 }
 
-export default function TarjetasServicio() {
+export default function SeccionServicios() {
   return (
     <Box sx={{ bgcolor: 'primary.main', py: 6 }}>
       <Container>
