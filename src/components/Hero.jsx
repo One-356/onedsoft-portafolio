@@ -130,7 +130,10 @@ export default function Hero() {
             <BotonInclinado component={RouterLink} to="/proyectos">
               Ver proyectos
             </BotonInclinado>
-            <BotonInclinado variante="borde" href="#contacto">
+            <BotonInclinado
+              oscuro={false}
+              onClick={() => document.getElementById('contacto')?.scrollIntoView({ behavior: 'smooth' })}
+            >
               Contáctame
             </BotonInclinado>
           </Box>
