@@ -1,5 +1,6 @@
 import { Box, Container, Typography } from '@mui/material';
 import TituloSeccion from './TituloSeccion';
+import foto from '../assets/me.jpeg';
 
 function Chip({ texto, bg, color = 'common.white' }) {
   return (
@@ -23,19 +24,7 @@ export default function SeccionPresentacion() {
   return (
     <Box sx={{ bgcolor: 'background.paper', py: 6 }}>
       <Container sx={{ display: 'flex', gap: 4, flexWrap: 'wrap', alignItems: 'center' }}>
-        <Box
-          sx={{
-            width: 160,
-            height: 200,
-            bgcolor: 'primary.main',
-            color: 'common.white',
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
-          }}
-        >
-        </Box>
+        <Box component="img" src={foto} alt="One" sx={{ width: 160, height: 200, objectFit: 'cover' }} />
 
         <Box sx={{ flex: 1, minWidth: 280 }}>
           <TituloSeccion>Hola, soy One</TituloSeccion>
